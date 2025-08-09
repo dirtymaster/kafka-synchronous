@@ -1,0 +1,7 @@
+POST http://localhost:8081/api/v1/notification
+Content-Type: application/json
+
+{
+  "emailId": "test@it.com",
+  "content": "test-content"
+}
